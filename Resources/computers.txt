@@ -1,0 +1,42 @@
+Sağlık Müdürlüğü,192.168.10.1,,15
+Veteriner İşleri Mdr.,192.168.15.1,172.16.0.36/30,4
+Veteriner İşleri Müdürlüğü Hayvan Borsası,192.168.16.1,172.16.0.92/30,2
+Veteriner İşleri Mdr. Hayvan Barınağı,192.168.17.1,172.16.0.120/30,15
+Çevre Müdürlüğü Atık Su Arıtma,192.168.22.1,172.16.0.128/30,15
+Mezarlıklar Müdürlüğü Hanife Sultan Mezarlığı,192.168.25.1,172.16.0.44/30,4
+Mezarlıklar Müdürlüğü Asri Mezarlığı,192.168.26.1,172.16.0.108/30,2
+Park Bahçeler Müd.,192.168.130.1,172.16.0.117/30,15
+Su Kanalizasyon Müd. Merkez,192.168.35.1,172.16.0.124/30,15
+Su Kanalizasyon Müd. Ek,192.168.36.1,172.16.0.96/30,2
+Fen İşleri Müd.,192.168.43.1,172.16.0.132/30,15
+Fen İşleri Müd. Bakım İkmal,192.168.41.1,172.16.0.40/30,4
+Hal Müd.,192.168.46.1,172.16.0.140/30,15
+Hal Müd. Zabıta Noktası,192.168.45.1,172.16.0.100/30,2
+Ulaşım Müd.,192.168.50.1,172.16.0.16/30,15
+Temizlik İşleri Müdürlüğü ve Zabıta Müdürlüğü,192.168.60.1,,50
+Zabıta Müd. Köy Garajı Zabıta,192.168.61.1,172.16.0.88/30,2
+Zabıta Müd. Otogar,192.168.62.1,172.16.0.32/30,4
+İtfaiye Müd.,192.168.70.1,,15
+Sağlık İşleri Müdürlüğü YADES,192.168.71.1,172.16.0.104/30,2
+Kültür Müd. ITKM,192.168.80.1,172.16.0.20/30,15
+Kültür Müd. Oğuz Ata,192.168.81.1,172.16.0.24/30,5
+Kültür Müd. Ismek Birimi,192.168.82.1,172.16.0.28/30,5
+Kültür Müd. Evlendirme,192.168.83.1,172.16.0.48/30,4
+Kültür Müd. Müze,192.168.84.1,172.16.0.112/30,2
+Kirazlı Dere Restaurant,192.168.85.1,,20
+Mali Hizmetler Müd. ÇÜNÜR SU VEZNESİ,192.168.121.1,172.16.0.52/30,2
+Mali Hizmetler Müd. DAVRAZ SU VEZNESİ,192.168.122.1,172.16.0.56/30,2
+Mali Hizmetler Müd. DOĞANCI SU VEZNESİ,192.168.123.1,172.16.0.60/30,2
+Mali Hizmetler Müd. GÜLİSTAN SU VEZNESİ,192.168.124.1,172.16.0.64/30,2
+Mali Hizmetler Müd. KARAAĞAÇ SU VEZNESİ,192.168.125.1,172.16.0.68/30,2
+Mali Hizmetler Müd. KÖY GARAJI SU VEZNE,192.168.126.1,172.16.0.72/30,2
+Mali Hizmetler Müd. SANAYİİ SU VEZNESİ,192.168.127.1,172.16.0.76/30,2
+Mali Hizmetler Müd. YEDİŞEHİTLER MAH. SU VEZNESİ,192.168.128.1,172.16.0.80/30,2
+Mali Hizmetler Müd. ÖLÇÜ AYAR BİRİMİ,192.168.129.1,172.16.0.84/30,2
+Gökkubbe,192.168.131.1,,4
+Fatih Sosyal Tesis,192.168.132.1,,4
+Emre Sosyal Tesisi,192.168.133.1,,4
+Bezirgan Sufrası,192.168.105.1,,15
+Kirazlıtepe,192.168.106.1,,5
+Gölcük,192.168.134.1,,15
+Atatürk Parkı,192.168.32.1,,15
